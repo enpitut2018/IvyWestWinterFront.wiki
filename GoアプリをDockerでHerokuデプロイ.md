@@ -17,11 +17,13 @@ CMD ["go", "run", "main.go"]
 ```
 
 以下のファイルを書き換える
-```app/dbutils/dbutils.go:28行目
+```go
+// app/dbutils/dbutils.go:28行目
 db, err := gorm.Open("postgres", os.Getenv("DATABASE_URL")) // osパッケージが必要
 ```
 
-```app/main.go:26行目
+```go
+// app/main.go:26行目
 log.Fatal(http.ListenAndServe(":"+os.Getenv("PORT"), myRouter))
 ```
 
