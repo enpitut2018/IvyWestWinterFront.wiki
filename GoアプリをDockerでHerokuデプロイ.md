@@ -35,6 +35,8 @@ $ heroku create # 作成されたアプリ名を確認する
 $ APP_NAME=<アプリ名>
 $ heroku addons:create heroku-postgresql:hobby-dev -a $APP_NAME
 $ heroku config:set PORT=8080 -a $APP_NAME
+$ heroku config:set AWS_ACCESS_KEY=******** -a $APP_NAME
+$ heroku config:set AWS_SECRET_KEY=******** -a $APP_NAME
 $ heroku container:push web --recursive -a $APP_NAME
 $ heroku container:release web -a $APP_NAME
 $ heroku open -a $APP_NAME
