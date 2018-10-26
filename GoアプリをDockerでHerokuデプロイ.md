@@ -40,6 +40,15 @@ $ heroku container:release web -a $APP_NAME
 $ heroku open -a $APP_NAME
 ```
 
+https://ivy-west-winter-test.herokuapp.com/ にデプロイするときは以下を実行
+```sh
+$ heroku container:login
+$ APP_NAME=ivy-west-winter-test # 初回だけ
+$ heroku container:push web --recursive -a $APP_NAME
+$ heroku container:release web -a $APP_NAME
+$ heroku open -a $APP_NAME
+```
+
 ## 参考資料
 
 https://devcenter.heroku.com/articles/container-registry-and-runtime#getting-started
