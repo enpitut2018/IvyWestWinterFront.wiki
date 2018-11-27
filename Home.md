@@ -1,4 +1,4 @@
-# IvyWestWinterFront
+# IvyWestWinterServer
 https://github.com/enpitut2018/IvyWestWinterServer/wiki
 
 # 議事録
